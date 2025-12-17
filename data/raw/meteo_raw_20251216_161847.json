@@ -1,0 +1,93 @@
+[
+  {
+    "city_name": "Paris",
+    "date": "2025-12-16",
+    "temperature_max": 14.4,
+    "temperature_min": 10.1,
+    "precipitation": 0.0,
+    "windspeed": 10.8,
+    "weather_code": 80,
+    "latitude": 48.859,
+    "longitude": 2.347,
+    "postal_code": "75001",
+    "geocoding_score": 0.9702972727272726
+  },
+  {
+    "city_name": "Paris",
+    "date": "2025-12-17",
+    "temperature_max": 11.7,
+    "temperature_min": 8.9,
+    "precipitation": 0.1,
+    "windspeed": 11.6,
+    "weather_code": 80,
+    "latitude": 48.859,
+    "longitude": 2.347,
+    "postal_code": "75001",
+    "geocoding_score": 0.9702972727272726
+  },
+  {
+    "city_name": "Paris",
+    "date": "2025-12-18",
+    "temperature_max": 13.6,
+    "temperature_min": 10.1,
+    "precipitation": 0.7,
+    "windspeed": 18.0,
+    "weather_code": 61,
+    "latitude": 48.859,
+    "longitude": 2.347,
+    "postal_code": "75001",
+    "geocoding_score": 0.9702972727272726
+  },
+  {
+    "city_name": "Paris",
+    "date": "2025-12-19",
+    "temperature_max": 12.2,
+    "temperature_min": 9.0,
+    "precipitation": 13.3,
+    "windspeed": 13.6,
+    "weather_code": 63,
+    "latitude": 48.859,
+    "longitude": 2.347,
+    "postal_code": "75001",
+    "geocoding_score": 0.9702972727272726
+  },
+  {
+    "city_name": "Paris",
+    "date": "2025-12-20",
+    "temperature_max": 8.6,
+    "temperature_min": 5.6,
+    "precipitation": 0.0,
+    "windspeed": 7.0,
+    "weather_code": 45,
+    "latitude": 48.859,
+    "longitude": 2.347,
+    "postal_code": "75001",
+    "geocoding_score": 0.9702972727272726
+  },
+  {
+    "city_name": "Paris",
+    "date": "2025-12-21",
+    "temperature_max": 11.7,
+    "temperature_min": 7.7,
+    "precipitation": 2.6,
+    "windspeed": 13.7,
+    "weather_code": 80,
+    "latitude": 48.859,
+    "longitude": 2.347,
+    "postal_code": "75001",
+    "geocoding_score": 0.9702972727272726
+  },
+  {
+    "city_name": "Paris",
+    "date": "2025-12-22",
+    "temperature_max": 11.3,
+    "temperature_min": 7.5,
+    "precipitation": 3.4,
+    "windspeed": 20.1,
+    "weather_code": 80,
+    "latitude": 48.859,
+    "longitude": 2.347,
+    "postal_code": "75001",
+    "geocoding_score": 0.9702972727272726
+  }
+]
